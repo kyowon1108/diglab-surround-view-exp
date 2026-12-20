@@ -1,0 +1,28 @@
+{
+  "data": "user-supplied",
+  "input_folder": "/home/diglab/OTFPARK/diglab_e1_e2/e2/scene-01_reverse_B3/in_tol02cm",
+  "stages": [
+    "revisit"
+  ],
+  "config": {
+    "score_min": 2.0,
+    "baseline_m": 0.08,
+    "angle_deg": 2.0,
+    "huber_m": 0.18,
+    "max_floor_m": 15.0,
+    "min_gap_m": 0.04,
+    "win_margin": 1.0,
+    "min_votes": 2,
+    "width_m": 2.36,
+    "length_m": 5.04,
+    "duplicate_cm": 10.0,
+    "max_age_s": 2.0
+  },
+  "python": "3.10.22",
+  "numpy": "2.2.6",
+  "source_files": [
+    "config.json",
+    "seen.csv",
+    "truth.csv"
+  ]
+}

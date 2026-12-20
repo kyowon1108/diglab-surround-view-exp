@@ -1,0 +1,4 @@
+﻿scene,window_s,eligible,censored,same_n,cross_n,any_n,two_times_n,two_times_pct,any_pct,cross_pct
+scene-04_parallel_south_aisle,0.5,76,0,2,3,5,1,1.3157894736842106,6.578947368421052,3.9473684210526314
+scene-04_parallel_south_aisle,1.0,76,0,15,20,28,11,14.473684210526315,36.8421052631579,26.31578947368421
+scene-04_parallel_south_aisle,2.0,76,0,48,32,60,51,67.10526315789474,78.94736842105263,42.10526315789474

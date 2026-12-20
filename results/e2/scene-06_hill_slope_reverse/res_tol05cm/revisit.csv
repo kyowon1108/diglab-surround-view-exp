@@ -1,0 +1,4 @@
+﻿scene,window_s,eligible,censored,same_n,cross_n,any_n,two_times_n,two_times_pct,any_pct,cross_pct
+scene-06_hill_slope_reverse,0.5,100,0,15,12,25,11,11.0,25.0,12.0
+scene-06_hill_slope_reverse,1.0,100,0,34,27,57,31,31.0,57.0,27.0
+scene-06_hill_slope_reverse,2.0,100,0,77,51,92,78,78.0,92.0,51.0

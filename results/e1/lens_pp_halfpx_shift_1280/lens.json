@@ -1,0 +1,23 @@
+{
+  "width": 1280,
+  "height": 960,
+  "angle_stop_deg": 96.0,
+  "reference": {
+    "model": "equisolid",
+    "fx": 430.6025,
+    "fy": 430.6025,
+    "cx": 639.5,
+    "cy": 479.5,
+    "theta_max_deg": 96.0,
+    "k": []
+  },
+  "candidate": {
+    "model": "equisolid",
+    "fx": 430.6025,
+    "fy": 430.6025,
+    "cx": 640.0,
+    "cy": 480.0,
+    "theta_max_deg": 96.0,
+    "k": []
+  }
+}

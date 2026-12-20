@@ -1,0 +1,38 @@
+{
+  "left": {
+    "model": "equisolid",
+    "fx": 215.30125,
+    "fy": 215.30125,
+    "cx": 319.5,
+    "cy": 239.5,
+    "theta_max_deg": 96.0,
+    "k": []
+  },
+  "front": {
+    "model": "equisolid",
+    "fx": 215.30125,
+    "fy": 215.30125,
+    "cx": 319.5,
+    "cy": 239.5,
+    "theta_max_deg": 96.0,
+    "k": []
+  },
+  "right": {
+    "model": "equisolid",
+    "fx": 215.30125,
+    "fy": 215.30125,
+    "cx": 319.5,
+    "cy": 239.5,
+    "theta_max_deg": 96.0,
+    "k": []
+  },
+  "rear": {
+    "model": "equisolid",
+    "fx": 215.30125,
+    "fy": 215.30125,
+    "cx": 319.5,
+    "cy": 239.5,
+    "theta_max_deg": 96.0,
+    "k": []
+  }
+}

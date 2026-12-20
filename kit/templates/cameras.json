@@ -1,0 +1,10 @@
+{
+  "front": {
+    "model": "pinhole",
+    "fx": 8,
+    "fy": 8,
+    "cx": 4,
+    "cy": 4,
+    "theta_max_deg": 80
+  }
+}

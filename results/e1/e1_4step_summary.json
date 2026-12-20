@@ -1,0 +1,66 @@
+{
+  "frame_id": 750,
+  "step1_flat_overlap_luma_diff": {
+    "L-F": {
+      "n_px": 11924,
+      "median_abs_luma": 8.54,
+      "p95_abs_luma": 30.26
+    },
+    "F-R": {
+      "n_px": 11397,
+      "median_abs_luma": 10.12,
+      "p95_abs_luma": 31.85
+    },
+    "R-B": {
+      "n_px": 12738,
+      "median_abs_luma": 11.48,
+      "p95_abs_luma": 65.56
+    },
+    "B-L": {
+      "n_px": 12934,
+      "median_abs_luma": 11.91,
+      "p95_abs_luma": 58.22
+    }
+  },
+  "step2_single_frame": {
+    "cov": 0.2895,
+    "obs": 9199,
+    "s_glob": 2.287
+  },
+  "step3_temporal_26f": {
+    "cov": 0.4828,
+    "obs": 18498,
+    "s_glob": 2.3005
+  },
+  "step4_plus_refiner": {
+    "cov": 0.4831,
+    "obs": 18563,
+    "s_glob": 2.3031,
+    "delta_deg": [
+      [
+        -0.0010999999940395355,
+        0.04320000112056732,
+        -0.07850000262260437
+      ],
+      [
+        -0.01209999993443489,
+        -0.026599999517202377,
+        0.0010000000474974513
+      ],
+      [
+        0.012500000186264515,
+        0.011699999682605267,
+        0.015699999406933784
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  },
+  "mean_abs_rgb_diff_step1_vs_step2": 71.55,
+  "mean_abs_rgb_diff_step3_vs_step4": 1.7,
+  "four_step_png": "/home/diglab/OTFPARK/diglab_e1_e2/e1/e1_4step_doubleline_f750.png",
+  "zoom_png": "/home/diglab/OTFPARK/diglab_e1_e2/e1/e1_4step_zoom_f750.png"
+}
