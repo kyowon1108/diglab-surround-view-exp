@@ -2,7 +2,7 @@
 from draw import *
 from point import follow
 import shutil
-CASES = {"success": ("S05", 14, 94), "fail1": ("S06", 9, 62), "fail2": ("S04", 8, 10), "fail3": ("S05", 26, 97)}
+CASES = {"success": ("S05", 14, 94), "fail1": ("S06", 9, 62), "fail2": ("S04", 8, 24), "fail3": ("S05", 26, 97)}
 name = sys.argv[1]; tag, k, a = CASES[name]; b = a + 60; sc = Scene(tag); q = np.load(sc.out / "sections.npz"); c, nr, tg, z = q["C"][k], q["n"][k], q["t"][k], float(q["z"][k]); full = follow(sc, np.r_[c, z], 0, b); out = sc.out / f"vid_{name}"; shutil.rmtree(out, ignore_errors=True); out.mkdir(); ME = ("A", "Ca", "Ci", "REF"); nr, tg, sg = orient(sc.T_w_bc(a), nr, tg); BV = {m: np.load(sc.out / f"bev_{m}.npy", mmap_mode="r") for m in ME}; CR = np.load(sc.out / "crops.npy", mmap_mode="r"); sec = {}
 for r in csv.DictReader(open(sc.out / "sec.csv")):
     if int(r["sec"]) == k: sec[r["method"], int(r["i"])] = [sg * float(x) for x in r["offsets"].split("|") if x]

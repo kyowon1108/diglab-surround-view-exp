@@ -1,7 +1,7 @@
 """One set of names, colours and time notation for every figure and clip. t = seconds since the start of the drive (the kit's own t)."""
 from lib import *
 from PIL import Image, ImageDraw, ImageFont
-NAME = {"A": "A 원본", "Bi": "B 한 위치 (ideal)", "Ci": "C 두 위치 (ideal)", "Ba": "B 한 위치 (auto)", "Ca": "C 두 위치 (auto)", "PRED": "PRED 예측 깊이", "REF": "REF 정답 깊이"}
+NAME = {"A": "A 원본", "F": "F 평면", "Bi": "B 한 위치 (ideal)", "Ci": "C 두 위치 (ideal)", "Ba": "B 한 위치 (auto)", "Ca": "C 두 위치 (auto)", "PRED": "PRED 예측 깊이", "REF": "REF 정답 깊이"}
 COL = {"A": (165, 165, 165), "Bi": (200, 170, 90), "Ci": (70, 140, 255), "Ca": (235, 90, 70), "PRED": (235, 90, 70), "REF": (90, 190, 110)}
 CAMK = ("왼쪽", "앞", "오른쪽", "뒤"); BG = (18, 20, 24); INK = (236, 238, 241); DIM = (165, 171, 180); EVT = (255, 210, 90)
 def fnt(s, bold=False): return ImageFont.truetype(str(WORK / "font.ttc"), s, index=6 if bold else 0)

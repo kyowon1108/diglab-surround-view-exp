@@ -1,0 +1,6 @@
+flat S03-S05 fix marks 16 {'A': 47.6, 'B': 203.4, 'F': 368.2, 'C': 190.0} median {'A': 17.9, 'B': 15.3, 'F': 0.1, 'C': 7.3}
+flat S03-S05 sys marks 16 {'A': 47.6, 'B': 196.5, 'F': 368.2, 'C': 187.9} median {'A': 17.9, 'B': 12.2, 'F': 0.1, 'C': 7.3}
+   largest C errors [('upper', 'no_pair', 573.0, 'A', 27.3), ('low', 'both_bad', 62.4, 'A', 41.2), ('low', 'both_bad', 52.4, 'A', 54.6), ('upper', 'both_bad', 39.3, 'A', 30.8)]
+slope S06 fix marks 10 {'A': 50.0, 'B': 93.8, 'F': 28.0, 'C': 94.8} median {'A': 7.5, 'B': 18.9, 'F': 0.0, 'C': 0.0}
+slope S06 sys marks 10 {'A': 50.0, 'B': 50.5, 'F': 28.0, 'C': 44.3} median {'A': 7.5, 'B': 6.9, 'F': 0.0, 'C': 0.0}
+   largest C errors [('low', 'pending', 101.1, 'A', 0.3), ('low', 'both_bad', 87.1, 'A', 24.0), ('low', 'within10', 3.2, 'A', 28.3), ('low', 'within10', 0.0, 'A', 0.7)]

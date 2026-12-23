@@ -25,4 +25,4 @@ def Mf(m):
 R = []
 for tag in ("S03", "S04", "S05", "S06"): k, i = pick(tag); R.append((tag, i, k)); print(tag, "line", k, "frame", i)
 sheet([Mf("PRED"), Mf("REF"), Z("PRED"), Z("REF")], [NAME["PRED"], NAME["REF"], "PRED 확대", "REF 확대"], R, "fig1_e1_depth_swap.png")
-sheet([(lambda m: lambda tag, i: carmap(bev(tag, m, i), P))(m) for m in ("A", "Bi", "Ca", "Ci", "REF")], [NAME[m] for m in ("A", "Bi", "Ca", "Ci", "REF")], [("S03", 108), ("S04", 58), ("S05", 110), ("S06", 88)], "fig2_e4_maps.png")
+sheet([(lambda m: lambda tag, i: carmap(bev(tag, m, i), P))(m) for m in ("A", "Bi", "Ca", "Ci", "F", "REF")], [NAME[m] for m in ("A", "Bi", "Ca", "Ci", "F", "REF")], [("S03", 108), ("S04", 58), ("S05", 110), ("S06", 88)], "fig2_e4_maps.png")
