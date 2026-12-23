@@ -1,0 +1,82 @@
+{
+ "largest_C_gap_errors_cm": {
+  "S03": [
+   [
+    "floor",
+    "pending",
+    22.7
+   ],
+   [
+    "low",
+    "both_bad",
+    9.8
+   ],
+   [
+    "floor",
+    "within10",
+    0.0
+   ]
+  ],
+  "S04": [
+   [
+    "low",
+    "both_bad",
+    62.4
+   ],
+   [
+    "low",
+    "both_bad",
+    52.4
+   ],
+   [
+    "floor",
+    "pending",
+    25.5
+   ]
+  ],
+  "S05": [
+   [
+    "upper",
+    "no_pair",
+    573.0
+   ],
+   [
+    "upper",
+    "no_pair",
+    170.2
+   ],
+   [
+    "upper",
+    "both_bad",
+    39.3
+   ]
+  ],
+  "S06": [
+   [
+    "low",
+    "pending",
+    101.1
+   ],
+   [
+    "low",
+    "both_bad",
+    87.1
+   ],
+   [
+    "low",
+    "within10",
+    3.2
+   ]
+  ]
+ },
+ "failure1_line_tracks": [
+  "section 9: observations of tracks that started on this line: 738, from 85 tracks; slid >10 cm 98%, decided 0%, drawn within 5 cm of the line 8%, drawn 20-45 cm to the + side 35%",
+  "   of those drawn 20-45 cm off: slid >10 cm 98 % undecided 100 %",
+  "   frames with tracks on the line: 1 - 121 | observations per frame in window 7.1"
+ ],
+ "horizontal_plane_height_error_cm_at_1m_beside_car": [
+  16.9,
+  17.3,
+  17.9
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "floor": {
+  "tracks": 254340,
+  "two_pct": 67.7,
+  "decided_pct": 56.4,
+  "chose_floor_of_decided_pct": 100.0,
+  "med_err_cm_first": 7.2,
+  "med_err_cm_B": 13.3,
+  "med_err_cm_C": 0.3,
+  "within10_first": 59.7,
+  "within10_B": 42.5,
+  "within10_C": 86.5
+ },
+ "solid": {
+  "tracks": 6249,
+  "two_pct": 80.9,
+  "decided_pct": 9.5,
+  "chose_floor_of_decided_pct": 12.6,
+  "med_err_cm_first": 61.5,
+  "med_err_cm_B": 60.0,
+  "med_err_cm_C": 60.5,
+  "within10_first": 4.2,
+  "within10_B": 2.7,
+  "within10_C": 4.2
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "reference": {
+    "model": "kb",
+    "fx": 220,
+    "fy": 221,
+    "cx": 319.5,
+    "cy": 239.5,
+    "k": [
+      0.01,
+      -0.004,
+      0,
+      0
+    ],
+    "theta_max_deg": 94
+  },
+  "candidate": {
+    "model": "kb",
+    "fx": 223,
+    "fy": 221,
+    "cx": 319.5,
+    "cy": 239.5,
+    "k": [
+      0.02,
+      -0.002
+    ],
+    "theta_max_deg": 94
+  },
+  "angle_stop_deg": 94,
+  "width": 640,
+  "height": 480
+}

@@ -1,0 +1,9 @@
+"""Three facts quoted in the report: which marks set the 0-2 m p95, the slip along the failure-1 line, and the floor-height error of a horizontal plane on the slope."""
+from lib import *
+import subprocess
+rd = lambda p: list(csv.DictReader(open(p, encoding="utf-8-sig"))); out = {}
+for t in ("S03", "S04", "S05", "S06"):
+    d = [r for r in rd(WORK / t / "e3_fix_r2/detail.csv") if r["mode"] == "ideal" and r["scope"] == "all_cam" and r["method"] == "C" and r["band"] == "0-2" and float(r["horizon"]) == 2 and not int(r["missing"])]; d.sort(key=lambda r: -abs(float(r["gap_cm"]))); out[t] = [(r["kind"], r["failure"], round(abs(float(r["gap_cm"])), 1)) for r in d[:3]]
+print("largest C errors per drive:", json.dumps(out)); out = {"largest_C_gap_errors_cm": out}
+r = subprocess.run([sys.executable, "link_eval.py", "S06", "9", "62", "122"], capture_output=True, text=True).stdout; print(r); out["failure1_line_tracks"] = r.splitlines()[1:]
+sc = Scene("S06H"); G = np.load(sc.out / "gt.npy", mmap_mode="r"); pre = make_pre(sc); V = pre.pinhole_valid.cpu().numpy(); ray = (pre.raw_z1 / pre.raw_norm[..., None]).cpu().numpy(); Tv = sc.T_wv(0); X = np.einsum("vij,vhwj->vhwi", Tv[:, :3, :3], ray) * np.nan_to_num(G[0])[..., None] + Tv[:, None, None, :3, 3]; T = sc.T_w_bc(0); q = (X - T[:3, 3]) @ T[:3, :3]; gap = np.linalg.norm(np.maximum(np.abs(q[..., :2]) - [L_M / 2, W_M / 2], 0), axis=-1); m = V & np.isfinite(G[0]) & (np.abs(q[..., 2]) < .02) & (np.abs(gap - 1.) < .05) & (np.abs(q[..., 0]) < 2); e = 100 * np.abs(X[..., 2][m] - sc.floor_z(0)); out["horizontal_plane_height_error_cm_at_1m_beside_car"] = [round(float(x), 1) for x in np.percentile(e, [5, 50, 95])]; print(out["horizontal_plane_height_error_cm_at_1m_beside_car"]); json.dump(out, open(WORK / "log/extra_checks.json", "w"), ensure_ascii=False, indent=1)

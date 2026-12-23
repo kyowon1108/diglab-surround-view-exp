@@ -1,0 +1,16 @@
+{
+ "floor 0-2 m": {
+  "followed_obs": 43389,
+  "slid_gt10cm_pct": 64.3,
+  "slid_median_cm": 20.3,
+  "decided_pct": 13.3,
+  "decided_and_slid_pct": 50.3
+ },
+ "solid 0-2 m": {
+  "followed_obs": 1275,
+  "slid_gt10cm_pct": 30.4,
+  "slid_median_cm": 2.4,
+  "decided_pct": 15.6,
+  "decided_and_slid_pct": 45.2
+ }
+}

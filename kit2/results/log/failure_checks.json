@@ -1,0 +1,16 @@
+{
+ "failure2_wall_points_near_line": {
+  "n": 104646,
+  "depth_err_cm_median": 110.4,
+  "floor_err_cm_median": 306.3,
+  "both_over_10cm_pct": 97.9
+ },
+ "failure3_after_reset": {
+  "observations": 55,
+  "candidate_distance_cm": 6.7,
+  "image_gap_px_max": 1.96,
+  "needed_px": 2.0,
+  "camera_moved_m_max": 4.56,
+  "angle_deg_max": 51.8
+ }
+}

@@ -1,0 +1,76 @@
+# map sections
+  S03          0-2m A     lines  12 obs   195 dup  19.0 miss  13.8 clean   6.7 [0,14] offset med 20.0 p95 47.5
+  S03          0-2m PRED  lines  12 obs   195 dup  12.3 miss  39.0 clean   8.2 [0,16] offset med 22.5 p95 42.5
+  S03          0-2m REF   lines  12 obs   195 dup   0.0 miss   0.5 clean  99.5 [98,100] offset med 0.0 p95 0.5
+  S03          0-2m F     lines  12 obs   195 dup   0.5 miss   0.5 clean  99.0 [97,100] offset med 0.0 p95 0.5
+  S03          0-2m Bi    lines  12 obs   195 dup   1.5 miss  76.4 clean   1.0 [0,2] offset med 14.8 p95 35.4
+  S03          0-2m Ci    lines  12 obs   195 dup   1.0 miss  11.8 clean  71.8 [59,88] offset med 2.5 p95 12.5
+  S03          0-2m Ba    lines  12 obs   195 dup  10.8 miss  47.2 clean   4.1 [0,9] offset med 15.5 p95 40.2
+  S03          0-2m Ca    lines  12 obs   195 dup  25.1 miss  21.0 clean  10.8 [0,27] offset med 15.0 p95 34.0
+  S04          0-2m A     lines   9 obs   151 dup   1.3 miss  53.6 clean  11.9 [0,28] offset med 10.8 p95 37.5
+  S04          0-2m PRED  lines   9 obs   151 dup  27.8 miss  34.4 clean   8.6 [1,19] offset med 11.0 p95 36.1
+  S04          0-2m REF   lines   9 obs   151 dup   0.0 miss   0.0 clean 100.0 [100,100] offset med 0.0 p95 0.5
+  S04          0-2m F     lines   9 obs   151 dup   0.0 miss   0.0 clean 100.0 [100,100] offset med 0.0 p95 0.5
+  S04          0-2m Bi    lines   9 obs   151 dup   3.3 miss  68.2 clean   3.3 [0,9] offset med 13.0 p95 45.0
+  S04          0-2m Ci    lines   9 obs   151 dup  35.8 miss  21.2 clean  19.2 [6,33] offset med 7.0 p95 24.0
+  S04          0-2m Ba    lines   9 obs   151 dup   5.3 miss  52.3 clean  19.9 [6,33] offset med 7.8 p95 42.7
+  S04          0-2m Ca    lines   9 obs   151 dup  19.2 miss  33.8 clean  25.8 [9,44] offset med 4.5 p95 22.5
+  S05          0-2m A     lines  21 obs   594 dup  22.1 miss  47.0 clean   3.7 [1,9] offset med 14.0 p95 34.7
+  S05          0-2m PRED  lines  21 obs   594 dup  19.5 miss  47.0 clean   9.6 [5,18] offset med 9.0 p95 47.5
+  S05          0-2m REF   lines  21 obs   594 dup   0.0 miss   0.3 clean  99.7 [99,100] offset med 0.0 p95 0.5
+  S05          0-2m F     lines  21 obs   594 dup   3.2 miss   0.3 clean  96.5 [87,100] offset med 0.0 p95 0.5
+  S05          0-2m Bi    lines  21 obs   594 dup   0.7 miss  79.3 clean   5.2 [2,11] offset med 14.5 p95 40.5
+  S05          0-2m Ci    lines  21 obs   594 dup   6.9 miss  11.6 clean  56.6 [37,71] offset med 3.0 p95 13.5
+  S05          0-2m Ba    lines  21 obs   594 dup   3.2 miss  63.0 clean   5.2 [2,10] offset med 15.0 p95 45.1
+  S05          0-2m Ca    lines  21 obs   594 dup  43.1 miss  10.8 clean  17.0 [5,29] offset med 6.5 p95 45.0
+  S06          0-2m A     lines  32 obs   657 dup   2.9 miss  38.5 clean  15.2 [4,29] offset med 18.0 p95 36.0
+  S06          0-2m PRED  lines  32 obs   657 dup  12.2 miss  21.2 clean  18.4 [8,31] offset med 11.2 p95 35.5
+  S06          0-2m REF   lines  32 obs   657 dup   0.0 miss   0.0 clean 100.0 [100,100] offset med 1.0 p95 1.0
+  S06          0-2m F     lines  32 obs   657 dup   0.0 miss   0.0 clean 100.0 [100,100] offset med 1.0 p95 1.5
+  S06          0-2m Bi    lines  32 obs   657 dup   0.2 miss  56.5 clean  18.0 [10,28] offset med 7.5 p95 24.9
+  S06          0-2m Ci    lines  32 obs   657 dup   0.8 miss   8.2 clean  76.1 [68,83] offset med 1.0 p95 9.0
+  S06          0-2m Ba    lines  32 obs   657 dup  10.4 miss  24.7 clean  31.5 [22,41] offset med 5.0 p95 20.1
+  S06          0-2m Ca    lines  32 obs   657 dup  20.2 miss  23.7 clean  18.6 [8,32] offset med 7.5 p95 27.5
+  S04+S05+S06  0-2m A     lines  62 obs  1402 dup  10.8 miss  43.7 clean  10.0 [4,19] offset med 15.0 p95 36.0
+  S04+S05+S06  0-2m PRED  lines  62 obs  1402 dup  17.0 miss  33.5 clean  13.6 [8,21] offset med 10.5 p95 38.0
+  S04+S05+S06  0-2m REF   lines  62 obs  1402 dup   0.0 miss   0.1 clean  99.9 [100,100] offset med 0.5 p95 1.0
+  S04+S05+S06  0-2m F     lines  62 obs  1402 dup   1.4 miss   0.1 clean  98.5 [95,100] offset med 0.5 p95 1.5
+  S04+S05+S06  0-2m Bi    lines  62 obs  1402 dup   0.7 miss  67.4 clean  11.0 [6,17] offset med 10.0 p95 37.0
+  S04+S05+S06  0-2m Ci    lines  62 obs  1402 dup   7.1 miss  11.1 clean  61.7 [53,70] offset med 1.5 p95 12.4
+  S04+S05+S06  0-2m Ba    lines  62 obs  1402 dup   6.8 miss  43.9 clean  19.1 [12,27] offset med 7.0 p95 37.0
+  S04+S05+S06  0-2m Ca    lines  62 obs  1402 dup  29.8 miss  19.3 clean  18.7 [11,27] offset med 7.0 p95 41.0
+  S03+S04+S05+S06 0-2m A     lines  74 obs  1597 dup  11.8 miss  40.1 clean   9.6 [4,17] offset med 15.5 p95 46.5
+  S03+S04+S05+S06 0-2m PRED  lines  74 obs  1597 dup  16.4 miss  34.2 clean  13.0 [8,19] offset med 12.0 p95 41.5
+  S03+S04+S05+S06 0-2m REF   lines  74 obs  1597 dup   0.0 miss   0.2 clean  99.8 [99,100] offset med 0.5 p95 1.0
+  S03+S04+S05+S06 0-2m F     lines  74 obs  1597 dup   1.3 miss   0.2 clean  98.6 [96,100] offset med 0.5 p95 1.5
+  S03+S04+S05+S06 0-2m Bi    lines  74 obs  1597 dup   0.8 miss  68.5 clean   9.8 [5,15] offset med 11.5 p95 36.9
+  S03+S04+S05+S06 0-2m Ci    lines  74 obs  1597 dup   6.4 miss  11.1 clean  62.9 [55,71] offset med 2.0 p95 12.5
+  S03+S04+S05+S06 0-2m Ba    lines  74 obs  1597 dup   7.3 miss  44.3 clean  17.3 [11,24] offset med 8.0 p95 37.5
+  S03+S04+S05+S06 0-2m Ca    lines  74 obs  1597 dup  29.2 miss  19.5 clean  17.7 [11,25] offset med 7.5 p95 41.0
+# E3 pooled over scenes, 2 s, 0-5 m, marks where A, B and C all exist (ideal links)
+  fix floor marks 42 shown A/B/C/F [26, 30, 30, 29] common 26 A: within10 3 med 102.6 gap_p95 260.1 | B: within10 3 med 46.1 gap_p95 163.2 | C: within10 18 med 0.0 gap_p95 75.3 |
+  fix low   marks 32 shown A/B/C/F [18, 23, 23, 22] common 18 A: within10 4 med 40.1 gap_p95 148.9 | B: within10 1 med 65.7 gap_p95 131.4 | C: within10 5 med 32.8 gap_p95 104.3 |
+  fix upper marks 55 shown A/B/C/F [7, 27, 27, 5] common 7 A: within10 2 med 43.3 gap_p95 72.1 | B: within10 1 med 53.1 gap_p95 462.2 | C: within10 0 med 56.7 gap_p95 436.0 |
+  sys floor marks 42 shown A/B/C/F [26, 30, 30, 29] common 26 A: within10 3 med 102.6 gap_p95 260.1 | B: within10 4 med 53.1 gap_p95 161.7 | C: within10 21 med 0.0 gap_p95 71.3 |
+  sys low   marks 32 shown A/B/C/F [18, 23, 23, 22] common 18 A: within10 4 med 40.1 gap_p95 148.9 | B: within10 4 med 54.4 gap_p95 147.3 | C: within10 8 med 15.9 gap_p95 82.6 |
+  sys upper marks 55 shown A/B/C/F [7, 27, 27, 5] common 7 A: within10 2 med 43.3 gap_p95 72.1 | B: within10 1 med 55.2 gap_p95 471.1 | C: within10 1 med 54.8 gap_p95 441.9 |
+# funnel by kind, fixed scale, 2 s, ideal, all_cam, C
+  ('S03', 'S04', 'S05') {"upper": {"n": 99, "two_n": 3, "two_votes_n": 1, "decided_n": 0, "selected_improved_n": 0, "missing": 26, "no_pair": 70, "both_bad": 3, "pending": 0, "wrong_choice": 0, "within10": 0}, "low": {"n": 32, "two_n": 16, "two_votes_n": 11, "decided_n": 10, "selected_improved_n": 3, "missing": 12, "no_pair": 4, "both_bad": 16, "pending": 0, "wrong_choice": 0, "within10": 0}, "floor": {"n": 90, "two_n": 60, "two_votes_n": 37, "decided_n": 37, "selected_improved_n": 37, "missing": 24, "no_pair": 6, "both_bad": 3, "pending": 22, "wrong_choice": 0, "within10": 35}}
+  ('S06',) {"upper": {"n": 35, "two_n": 1, "two_votes_n": 1, "decided_n": 1, "selected_improved_n": 1, "missing": 12, "no_pair": 22, "both_bad": 0, "pending": 0, "wrong_choice": 0, "within10": 1}, "low": {"n": 35, "two_n": 24, "two_votes_n": 10, "decided_n": 9, "selected_improved_n": 9, "missing": 4, "no_pair": 7, "both_bad": 6, "pending": 11, "wrong_choice": 0, "within10": 7}, "other": {"n": 30, "two_n": 24, "two_votes_n": 11, "decided_n": 11, "selected_improved_n": 11, "missing": 4, "no_pair": 2, "both_bad": 5, "pending": 10, "wrong_choice": 0, "within10": 9}}
+# B -> C gap p95 gain, ideal all_cam 0-2 m 2 s
+  fix S03 ideal/all_cam/B common 4 12.339 -> 20.793 gain -68.52
+  fix S03 original/native/A common 3 16.862 -> 8.7847 gain 47.902
+  fix S04 ideal/all_cam/B common 8 64.654 -> 58.888 gain 8.9188
+  fix S04 original/native/A common 8 49.917 -> 58.888 gain -17.97
+  fix S05 ideal/all_cam/B common 9 437.01 -> 411.89 gain 5.7487
+  fix S05 original/native/A common 7 40.867 -> 412.88 gain -910.2
+  fix S06 ideal/all_cam/B common 10 93.768 -> 94.828 gain -1.130
+  fix S06 original/native/A common 10 49.960 -> 94.828 gain -89.80
+  sys S03 ideal/all_cam/B common 4 30.967 -> 25.627 gain 17.244
+  sys S03 original/native/A common 3 16.862 -> 9.0993 gain 46.036
+  sys S04 ideal/all_cam/B common 8 49.027 -> 52.189 gain -6.448
+  sys S04 original/native/A common 8 49.917 -> 52.189 gain -4.550
+  sys S05 ideal/all_cam/B common 9 452.30 -> 429.14 gain 5.1212
+  sys S05 original/native/A common 7 40.867 -> 427.56 gain -946.2
+  sys S06 ideal/all_cam/B common 10 50.523 -> 44.294 gain 12.328
+  sys S06 original/native/A common 10 49.960 -> 44.294 gain 11.340

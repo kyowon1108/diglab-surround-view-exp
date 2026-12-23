@@ -1,0 +1,37 @@
+{
+  "experiment": "maps",
+  "kit_version": "2.0",
+  "python": "3.10.22",
+  "numpy": "2.2.6",
+  "source": "user-supplied",
+  "files": [
+    "config.json",
+    "coverage.csv",
+    "sections.csv",
+    "timing.csv"
+  ],
+  "config": {
+    "score_min": 2.0,
+    "baseline_m": 0.08,
+    "angle_deg": 2.0,
+    "huber_m": 0.18,
+    "max_floor_m": 15.0,
+    "min_gap_m": 0.04,
+    "win_margin": 1.0,
+    "min_votes": 2,
+    "width_m": 2.36,
+    "length_m": 5.04,
+    "duplicate_cm": 10.0,
+    "max_age_s": 2.0
+  },
+  "code_files": {
+    "bridge.py": "a3ad2799987f47ee22751c58e9dd68b3e25adf7a5e5cb4934aef2f9fd3cf68d0",
+    "depth_pair.py": "8b6a429060b79344e128a141e9180a5c5c9da9c49c471ac27c1950ffcd670726",
+    "experiments.py": "459afd1c44ff3cc9c2d1fbca02d0fcb4e7797fb403dea7c1084ebd3dc5f848bb",
+    "export_depth.py": "d5b2d9251a109e342169242ea73e71efd48dc622f0ecf20137d452d7eba0d3b8",
+    "lk.py": "52e7312e84e4a7b5f87cbbb9322796569fb24c4295a81878af4c70c40d101c2e",
+    "stage_scene.py": "cf156b53bfbd54e4f529e02112a3454f505475135080d283ed8fee47412e26b3",
+    "study.py": "0d75c26893edb65cf21d02c4e012c1f9007221977e7212a83838a7c8e48c2e6f",
+    "verify.py": "5b025c22ca380a47475c13fe06e1b7d3f424d5a90ead836a81487e1315f803c3"
+  }
+}

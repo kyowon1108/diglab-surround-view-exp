@@ -1,0 +1,241 @@
+## E2 radius sensitivity (all distances pooled, 2 s)
+LK  S03 r=1px  n 63 eligible 49 first-miss 60 (95.2%) success 1 clean 0 cross 0 wrong 16/28 (57.1%)
+LK  S03 r=2px  n 63 eligible 49 first-miss 52 (82.5%) success 5 clean 1 cross 0 wrong 66/121 (54.5%)
+LK  S03 r=3px  n 63 eligible 49 first-miss 49 (77.8%) success 7 clean 2 cross 0 wrong 72/149 (48.3%)
+LK  S04 r=1px  n 76 eligible 62 first-miss 72 (94.7%) success 1 clean 0 cross 0 wrong 25/39 (64.1%)
+LK  S04 r=2px  n 76 eligible 62 first-miss 67 (88.2%) success 3 clean 1 cross 0 wrong 64/99 (64.6%)
+LK  S04 r=3px  n 76 eligible 62 first-miss 58 (76.3%) success 8 clean 5 cross 0 wrong 94/200 (47.0%)
+LK  S05 r=1px  n 82 eligible 76 first-miss 78 (95.1%) success 2 clean 1 cross 0 wrong 14/36 (38.9%)
+LK  S05 r=2px  n 82 eligible 76 first-miss 73 (89.0%) success 3 clean 2 cross 0 wrong 33/75 (44.0%)
+LK  S05 r=3px  n 82 eligible 76 first-miss 66 (80.5%) success 5 clean 3 cross 0 wrong 50/125 (40.0%)
+LK  S06 r=1px  n 100 eligible 92 first-miss 94 (94.0%) success 0 clean 0 cross 0 wrong 39/58 (67.2%)
+LK  S06 r=2px  n 100 eligible 92 first-miss 81 (81.0%) success 7 clean 2 cross 0 wrong 101/199 (50.8%)
+LK  S06 r=3px  n 100 eligible 92 first-miss 71 (71.0%) success 12 clean 3 cross 0 wrong 167/307 (54.4%)
+latent S03 r=1px  n 63 eligible 49 first-miss 56 (88.9%) success 1 clean 1 cross 0 wrong 32/68 (47.1%)
+latent S03 r=2px  n 63 eligible 49 first-miss 48 (76.2%) success 5 clean 2 cross 0 wrong 74/142 (52.1%)
+latent S03 r=3px  n 63 eligible 49 first-miss 45 (71.4%) success 5 clean 2 cross 0 wrong 74/170 (43.5%)
+latent S04 r=1px  n 76 eligible 62 first-miss 68 (89.5%) success 3 clean 1 cross 0 wrong 44/72 (61.1%)
+latent S04 r=2px  n 76 eligible 62 first-miss 57 (75.0%) success 7 clean 4 cross 0 wrong 81/184 (44.0%)
+latent S04 r=3px  n 76 eligible 62 first-miss 48 (63.2%) success 9 clean 6 cross 0 wrong 122/278 (43.9%)
+## E2 by kind, r=2, 2 s, LK
+S03 {'upper': {'n': 29, 'first_miss': 27, 'eligible': 16, 'success': 2}, 'low': {'n': 4, 'first_miss': 4, 'eligible': 4, 'success': 0}, 'floor': {'n': 30, 'first_miss': 21, 'eligible': 29, 'success': 3}}
+S04 {'upper': {'n': 35, 'first_miss': 34, 'eligible': 24, 'success': 0}, 'low': {'n': 11, 'first_miss': 10, 'eligible': 11, 'success': 1}, 'floor': {'n': 30, 'first_miss': 23, 'eligible': 27, 'success': 2}}
+S05 {'low': {'n': 17, 'first_miss': 13, 'eligible': 16, 'success': 3}, 'floor': {'n': 30, 'first_miss': 26, 'eligible': 27, 'success': 0}, 'upper': {'n': 35, 'first_miss': 34, 'eligible': 33, 'success': 0}}
+S06 {'upper': {'n': 35, 'first_miss': 34, 'eligible': 30, 'success': 0}, 'low': {'n': 35, 'first_miss': 24, 'eligible': 34, 'success': 6}, 'other': {'n': 30, 'first_miss': 23, 'eligible': 28, 'success': 1}}
+## E3 0-2 m, 2 s, all_cam, scale=fix
+S03 auto     B         n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 auto     C         n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 auto     C_no_gate n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 auto     C_one     n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 auto     F         n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 oracle   B         n   9 measured   2 miss 77.8 gap_p95 18.1 point_p95 20.6 over10 0.0 fix_n 0 t -
+S03 oracle   C         n   9 measured   2 miss 77.8 gap_p95 18.0 point_p95 20.5 over10 0.0 fix_n 0 t -
+S03 oracle   C_no_gate n   9 measured   2 miss 77.8 gap_p95 18.0 point_p95 20.5 over10 0.0 fix_n 0 t -
+S03 oracle   C_one     n   9 measured   2 miss 77.8 gap_p95 18.0 point_p95 20.5 over10 0.0 fix_n 0 t -
+S03 oracle   F         n   9 measured   2 miss 77.8 gap_p95 39.9 point_p95 52.2 over10 50.0 fix_n 1 t 0.67
+S03 ideal    B         n   9 measured   4 miss 55.6 gap_p95 12.3 point_p95 27.3 over10 25.0 fix_n 3 t 0.17
+S03 ideal    C         n   9 measured   4 miss 55.6 gap_p95 20.8 point_p95 22.4 over10 25.0 fix_n 2 t 0.83
+S03 ideal    C_no_gate n   9 measured   4 miss 55.6 gap_p95 20.8 point_p95 22.4 over10 25.0 fix_n 2 t 0.83
+S03 ideal    C_one     n   9 measured   4 miss 55.6 gap_p95 13.7 point_p95 29.2 over10 25.0 fix_n 2 t 1.08
+S03 ideal    F         n   9 measured   4 miss 55.6 gap_p95 36.6 point_p95 47.4 over10 25.0 fix_n 1 t 0.67
+S03 original A         n   9 measured   3 miss 66.7 gap_p95 16.9 point_p95 33.5 over10 33.3 fix_n 0 t -
+S04 auto     B         n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 auto     C         n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 auto     C_no_gate n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 auto     C_one     n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 auto     F         n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 oracle   B         n   8 measured   3 miss 62.5 gap_p95 18.4 point_p95 50.7 over10 0.0 fix_n 0 t -
+S04 oracle   C         n   8 measured   3 miss 62.5 gap_p95 16.6 point_p95 37.0 over10 0.0 fix_n 0 t -
+S04 oracle   C_no_gate n   8 measured   3 miss 62.5 gap_p95 16.6 point_p95 36.6 over10 0.0 fix_n 1 t 1.50
+S04 oracle   C_one     n   8 measured   3 miss 62.5 gap_p95 16.6 point_p95 39.6 over10 0.0 fix_n 0 t -
+S04 oracle   F         n   8 measured   3 miss 62.5 gap_p95 2.6 point_p95 7.1 over10 0.0 fix_n 2 t 0.83
+S04 ideal    B         n   8 measured   8 miss 0.0 gap_p95 64.7 point_p95 79.2 over10 0.0 fix_n 6 t 0.58
+S04 ideal    C         n   8 measured   8 miss 0.0 gap_p95 58.9 point_p95 76.6 over10 12.5 fix_n 4 t 1.50
+S04 ideal    C_no_gate n   8 measured   8 miss 0.0 gap_p95 58.9 point_p95 76.6 over10 12.5 fix_n 5 t 1.50
+S04 ideal    C_one     n   8 measured   8 miss 0.0 gap_p95 67.8 point_p95 83.3 over10 0.0 fix_n 4 t 1.33
+S04 ideal    F         n   8 measured   6 miss 25.0 gap_p95 123.2 point_p95 129.0 over10 33.3 fix_n 2 t 1.42
+S04 original A         n   8 measured   8 miss 0.0 gap_p95 49.9 point_p95 56.0 over10 0.0 fix_n 0 t -
+S05 auto     B         n  16 measured   1 miss 93.8 gap_p95 13.8 point_p95 14.3 over10 0.0 fix_n 1 t 0.17
+S05 auto     C         n  16 measured   1 miss 93.8 gap_p95 14.3 point_p95 14.7 over10 0.0 fix_n 0 t -
+S05 auto     C_no_gate n  16 measured   1 miss 93.8 gap_p95 14.3 point_p95 14.7 over10 0.0 fix_n 0 t -
+S05 auto     C_one     n  16 measured   1 miss 93.8 gap_p95 5.0 point_p95 5.2 over10 0.0 fix_n 1 t 1.50
+S05 auto     F         n  16 measured   1 miss 93.8 gap_p95 55.4 point_p95 58.7 over10 100.0 fix_n 1 t 0.50
+S05 oracle   B         n  16 measured   5 miss 68.8 gap_p95 46.9 point_p95 59.3 over10 60.0 fix_n 2 t 0.25
+S05 oracle   C         n  16 measured   5 miss 68.8 gap_p95 45.5 point_p95 57.2 over10 60.0 fix_n 0 t -
+S05 oracle   C_no_gate n  16 measured   5 miss 68.8 gap_p95 45.5 point_p95 57.2 over10 60.0 fix_n 0 t -
+S05 oracle   C_one     n  16 measured   5 miss 68.8 gap_p95 45.5 point_p95 57.6 over10 60.0 fix_n 2 t 1.25
+S05 oracle   F         n  16 measured   5 miss 68.8 gap_p95 662.9 point_p95 689.1 over10 60.0 fix_n 3 t 0.50
+S05 ideal    B         n  16 measured   9 miss 43.8 gap_p95 437.0 point_p95 441.1 over10 44.4 fix_n 9 t 0.17
+S05 ideal    C         n  16 measured   9 miss 43.8 gap_p95 411.9 point_p95 415.9 over10 44.4 fix_n 4 t 1.33
+S05 ideal    C_no_gate n  16 measured   9 miss 43.8 gap_p95 411.9 point_p95 415.9 over10 44.4 fix_n 4 t 1.25
+S05 ideal    C_one     n  16 measured   9 miss 43.8 gap_p95 411.9 point_p95 415.9 over10 33.3 fix_n 7 t 1.17
+S05 ideal    F         n  16 measured   8 miss 50.0 gap_p95 663.5 point_p95 768.9 over10 50.0 fix_n 7 t 0.67
+S05 original A         n  16 measured   7 miss 56.2 gap_p95 40.9 point_p95 68.9 over10 14.3 fix_n 0 t -
+S06 auto     B         n  14 measured   4 miss 71.4 gap_p95 82.7 point_p95 169.3 over10 50.0 fix_n 4 t 0.17
+S06 auto     C         n  14 measured   4 miss 71.4 gap_p95 42.3 point_p95 104.9 over10 50.0 fix_n 2 t 1.42
+S06 auto     C_no_gate n  14 measured   4 miss 71.4 gap_p95 39.6 point_p95 104.9 over10 25.0 fix_n 3 t 1.33
+S06 auto     C_one     n  14 measured   4 miss 71.4 gap_p95 83.9 point_p95 159.6 over10 50.0 fix_n 3 t 1.00
+S06 auto     F         n  14 measured   4 miss 71.4 gap_p95 79.8 point_p95 121.9 over10 50.0 fix_n 2 t 0.75
+S06 oracle   B         n  14 measured   6 miss 57.1 gap_p95 76.4 point_p95 163.0 over10 50.0 fix_n 5 t 0.17
+S06 oracle   C         n  14 measured   6 miss 57.1 gap_p95 68.7 point_p95 153.2 over10 33.3 fix_n 4 t 1.83
+S06 oracle   C_no_gate n  14 measured   6 miss 57.1 gap_p95 64.2 point_p95 148.0 over10 16.7 fix_n 5 t 1.83
+S06 oracle   C_one     n  14 measured   6 miss 57.1 gap_p95 71.6 point_p95 157.8 over10 50.0 fix_n 5 t 1.50
+S06 oracle   F         n  14 measured   6 miss 57.1 gap_p95 38.2 point_p95 86.5 over10 16.7 fix_n 5 t 1.33
+S06 ideal    B         n  14 measured  10 miss 28.6 gap_p95 93.8 point_p95 164.5 over10 50.0 fix_n 9 t 0.17
+S06 ideal    C         n  14 measured  10 miss 28.6 gap_p95 94.8 point_p95 171.8 over10 20.0 fix_n 8 t 1.33
+S06 ideal    C_no_gate n  14 measured  10 miss 28.6 gap_p95 94.8 point_p95 171.8 over10 20.0 fix_n 8 t 1.25
+S06 ideal    C_one     n  14 measured  10 miss 28.6 gap_p95 93.0 point_p95 155.0 over10 50.0 fix_n 8 t 1.00
+S06 ideal    F         n  14 measured  10 miss 28.6 gap_p95 28.0 point_p95 41.9 over10 10.0 fix_n 7 t 0.67
+S06 original A         n  14 measured  10 miss 28.6 gap_p95 50.0 point_p95 105.8 over10 10.0 fix_n 0 t -
+## A vs B/C/F on common marks, all distances, scale=fix, 2 s
+S03 0-2 all   n   9 A-missing   6 common   3 | A: gap p50 10.9 p95 16.9 pt50 19.5 in10 1 | B: gap p50 10.6 p95 12.4 pt50 26.5 in10 0 | C: gap p50 0.0 p95 8.8 pt50 0.0 in10 2 |
+S03 0-2 floor n   5 A-missing   3 common   2 | A: gap p50 14.2 p95 17.2 pt50 27.3 in10 0 | B: gap p50 11.6 p95 12.5 pt50 27.0 in10 0 | C: gap p50 0.0 p95 0.0 pt50 0.0 in10 2 |
+S03 0-2 low   n   1 A-missing   0 common   1 | A: gap p50 7.3 p95 7.3 pt50 9.5 in10 1 | B: gap p50 9.2 p95 9.2 pt50 12.0 in10 0 | C: gap p50 9.8 p95 9.8 pt50 12.7 in10 0 |
+S03 0-2 upper n   3 A-missing   3 common   0 | -
+S03 0-5 all   n  22 A-missing  15 common   7 | A: gap p50 148.1 p95 238.7 pt50 152.0 in10 1 | B: gap p50 45.7 p95 216.4 pt50 46.4 in10 0 | C: gap p50 0.0 p95 35.3 pt50 0.0 in10 5 |
+S03 0-5 floor n  13 A-missing   7 common   6 | A: gap p50 165.2 p95 241.5 pt50 176.6 in10 0 | B: gap p50 92.0 p95 220.2 pt50 95.4 in10 0 | C: gap p50 0.0 p95 34.8 pt50 0.0 in10 5 |
+S03 0-5 low   n   3 A-missing   2 common   1 | A: gap p50 7.3 p95 7.3 pt50 9.5 in10 1 | B: gap p50 9.2 p95 9.2 pt50 12.0 in10 0 | C: gap p50 9.8 p95 9.8 pt50 12.7 in10 0 |
+S03 0-5 upper n   6 A-missing   6 common   0 | -
+S04 0-2 all   n   8 A-missing   0 common   8 | A: gap p50 12.4 p95 49.9 pt50 21.5 in10 3 | B: gap p50 19.8 p95 64.7 pt50 31.5 in10 2 | C: gap p50 15.8 p95 58.9 pt50 18.9 in10 2 |
+S04 0-2 floor n   4 A-missing   0 common   4 | A: gap p50 9.9 p95 27.7 pt50 21.5 in10 1 | B: gap p50 13.2 p95 37.0 pt50 31.5 in10 1 | C: gap p50 2.5 p95 22.4 pt50 5.6 in10 2 |
+S04 0-2 low   n   2 A-missing   0 common   2 | A: gap p50 47.9 p95 54.0 pt50 53.2 in10 0 | B: gap p50 63.5 p95 67.0 pt50 78.6 in10 0 | C: gap p50 57.4 p95 61.9 pt50 74.2 in10 0 |
+S04 0-2 upper n   2 A-missing   0 common   2 | A: gap p50 4.5 p95 6.3 pt50 5.0 in10 2 | B: gap p50 12.3 p95 16.5 pt50 14.7 in10 1 | C: gap p50 15.8 p95 19.2 pt50 18.9 in10 0 |
+S04 0-5 all   n  40 A-missing  22 common  18 | A: gap p50 34.5 p95 147.5 pt50 36.2 in10 4 | B: gap p50 44.7 p95 165.7 pt50 47.8 in10 2 | C: gap p50 30.2 p95 110.1 pt50 31.6 in10 3 |
+S04 0-5 floor n  11 A-missing   3 common   8 | A: gap p50 23.8 p95 139.8 pt50 27.8 in10 1 | B: gap p50 39.4 p95 132.6 pt50 44.2 in10 1 | C: gap p50 13.2 p95 60.0 pt50 17.4 in10 3 |
+S04 0-5 low   n   9 A-missing   3 common   6 | A: gap p50 40.4 p95 148.8 pt50 42.1 in10 1 | B: gap p50 54.3 p95 155.4 pt50 63.8 in10 0 | C: gap p50 42.1 p95 59.9 pt50 44.6 in10 0 |
+S04 0-5 upper n  20 A-missing  16 common   4 | A: gap p50 32.4 p95 75.0 pt50 34.0 in10 2 | B: gap p50 64.3 p95 113.1 pt50 68.2 in10 1 | C: gap p50 64.3 p95 115.4 pt50 67.9 in10 0 |
+S05 0-2 all   n  16 A-missing   9 common   7 | A: gap p50 21.7 p95 40.9 pt50 43.3 in10 2 | B: gap p50 16.2 p95 439.5 pt50 26.9 in10 1 | C: gap p50 14.2 p95 412.9 pt50 14.7 in10 3 |
+S05 0-2 floor n   4 A-missing   1 common   3 | A: gap p50 5.8 p95 20.1 pt50 8.7 in10 2 | B: gap p50 7.6 p95 34.1 pt50 11.4 in10 1 | C: gap p50 0.0 p95 4.0 pt50 0.0 in10 3 |
+S05 0-2 low   n   3 A-missing   2 common   1 | A: gap p50 45.2 p95 45.2 pt50 53.6 in10 0 | B: gap p50 14.4 p95 14.4 pt50 14.9 in10 0 | C: gap p50 14.2 p95 14.2 pt50 14.7 in10 0 |
+S05 0-2 upper n   9 A-missing   6 common   3 | A: gap p50 27.3 p95 30.4 pt50 43.3 in10 0 | B: gap p50 37.7 p95 554.3 pt50 53.1 in10 0 | C: gap p50 39.3 p95 519.6 pt50 56.7 in10 0 |
+S05 0-5 all   n  34 A-missing  22 common  12 | A: gap p50 38.0 p95 150.6 pt50 57.4 in10 2 | B: gap p50 40.1 p95 364.7 pt50 49.8 in10 1 | C: gap p50 23.5 p95 343.2 pt50 23.9 in10 5 |
+S05 0-5 floor n   9 A-missing   3 common   6 | A: gap p50 55.1 p95 149.0 pt50 80.8 in10 2 | B: gap p50 48.9 p95 145.2 pt50 55.3 in10 1 | C: gap p50 0.0 p95 117.5 pt50 0.0 in10 5 |
+S05 0-5 low   n   8 A-missing   5 common   3 | A: gap p50 57.5 p95 134.8 pt50 61.2 in10 0 | B: gap p50 42.5 p95 114.1 pt50 45.0 in10 0 | C: gap p50 41.3 p95 114.0 pt50 43.9 in10 0 |
+S05 0-5 upper n  17 A-missing  14 common   3 | A: gap p50 27.3 p95 30.4 pt50 43.3 in10 0 | B: gap p50 37.7 p95 554.3 pt50 53.1 in10 0 | C: gap p50 39.3 p95 519.6 pt50 56.7 in10 0 |
+S06 0-2 all   n  14 A-missing   4 common  10 | A: gap p50 7.5 p95 50.0 pt50 39.9 in10 2 | B: gap p50 18.9 p95 93.8 pt50 59.0 in10 2 | C: gap p50 0.0 p95 94.8 pt50 0.0 in10 8 |
+S06 0-2 low   n   6 A-missing   0 common   6 | A: gap p50 13.7 p95 28.3 pt50 23.6 in10 2 | B: gap p50 55.5 p95 97.0 pt50 68.7 in10 1 | C: gap p50 1.6 p95 97.6 pt50 1.7 in10 4 |
+S06 0-2 upper n   4 A-missing   4 common   0 | -
+S06 0-5 all   n  33 A-missing  19 common  14 | A: gap p50 26.1 p95 274.1 pt50 42.9 in10 2 | B: gap p50 22.1 p95 96.6 pt50 59.0 in10 2 | C: gap p50 0.0 p95 92.0 pt50 0.0 in10 10 |
+S06 0-5 low   n  12 A-missing   4 common   8 | A: gap p50 26.1 p95 70.4 pt50 36.3 in10 2 | B: gap p50 55.5 p95 98.7 pt50 68.7 in10 1 | C: gap p50 1.6 p95 96.2 pt50 1.7 in10 5 |
+S06 0-5 upper n  12 A-missing  12 common   0 | -
+## E3 0-2 m, 2 s, all_cam, scale=sys
+S03 auto     B         n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 auto     C         n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 auto     C_no_gate n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 auto     C_one     n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 auto     F         n   9 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S03 oracle   B         n   9 measured   2 miss 77.8 gap_p95 8.9 point_p95 11.6 over10 0.0 fix_n 1 t 0.67
+S03 oracle   C         n   9 measured   2 miss 77.8 gap_p95 9.4 point_p95 12.3 over10 0.0 fix_n 0 t -
+S03 oracle   C_no_gate n   9 measured   2 miss 77.8 gap_p95 9.4 point_p95 12.3 over10 0.0 fix_n 0 t -
+S03 oracle   C_one     n   9 measured   2 miss 77.8 gap_p95 9.4 point_p95 12.3 over10 0.0 fix_n 0 t -
+S03 oracle   F         n   9 measured   2 miss 77.8 gap_p95 39.9 point_p95 52.2 over10 50.0 fix_n 1 t 0.67
+S03 ideal    B         n   9 measured   4 miss 55.6 gap_p95 31.0 point_p95 33.6 over10 0.0 fix_n 2 t 0.17
+S03 ideal    C         n   9 measured   4 miss 55.6 gap_p95 25.6 point_p95 27.6 over10 0.0 fix_n 2 t 1.00
+S03 ideal    C_no_gate n   9 measured   4 miss 55.6 gap_p95 25.6 point_p95 27.6 over10 0.0 fix_n 2 t 0.83
+S03 ideal    C_one     n   9 measured   4 miss 55.6 gap_p95 31.1 point_p95 34.0 over10 0.0 fix_n 1 t 0.17
+S03 ideal    F         n   9 measured   4 miss 55.6 gap_p95 36.6 point_p95 47.4 over10 25.0 fix_n 1 t 0.67
+S03 original A         n   9 measured   3 miss 66.7 gap_p95 16.9 point_p95 33.5 over10 33.3 fix_n 0 t -
+S04 auto     B         n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 auto     C         n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 auto     C_no_gate n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 auto     C_one     n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 auto     F         n   8 measured   0 miss 100.0 gap_p95 - point_p95 - over10 - fix_n 0 t -
+S04 oracle   B         n   8 measured   3 miss 62.5 gap_p95 14.3 point_p95 31.0 over10 0.0 fix_n 2 t 0.83
+S04 oracle   C         n   8 measured   3 miss 62.5 gap_p95 15.8 point_p95 33.0 over10 0.0 fix_n 0 t -
+S04 oracle   C_no_gate n   8 measured   3 miss 62.5 gap_p95 15.8 point_p95 32.8 over10 0.0 fix_n 1 t 1.50
+S04 oracle   C_one     n   8 measured   3 miss 62.5 gap_p95 15.8 point_p95 34.5 over10 0.0 fix_n 0 t -
+S04 oracle   F         n   8 measured   3 miss 62.5 gap_p95 2.6 point_p95 7.1 over10 0.0 fix_n 2 t 0.83
+S04 ideal    B         n   8 measured   8 miss 0.0 gap_p95 49.0 point_p95 62.2 over10 0.0 fix_n 7 t 0.17
+S04 ideal    C         n   8 measured   8 miss 0.0 gap_p95 52.2 point_p95 66.2 over10 12.5 fix_n 4 t 1.58
+S04 ideal    C_no_gate n   8 measured   8 miss 0.0 gap_p95 52.2 point_p95 66.2 over10 12.5 fix_n 6 t 1.50
+S04 ideal    C_one     n   8 measured   8 miss 0.0 gap_p95 50.7 point_p95 61.9 over10 0.0 fix_n 6 t 1.33
+S04 ideal    F         n   8 measured   6 miss 25.0 gap_p95 123.2 point_p95 129.0 over10 33.3 fix_n 2 t 1.42
+S04 original A         n   8 measured   8 miss 0.0 gap_p95 49.9 point_p95 56.0 over10 0.0 fix_n 0 t -
+S05 auto     B         n  16 measured   1 miss 93.8 gap_p95 5.5 point_p95 6.0 over10 0.0 fix_n 1 t 1.50
+S05 auto     C         n  16 measured   1 miss 93.8 gap_p95 9.2 point_p95 9.4 over10 0.0 fix_n 0 t -
+S05 auto     C_no_gate n  16 measured   1 miss 93.8 gap_p95 9.2 point_p95 9.4 over10 0.0 fix_n 0 t -
+S05 auto     C_one     n  16 measured   1 miss 93.8 gap_p95 4.1 point_p95 4.2 over10 0.0 fix_n 1 t 1.33
+S05 auto     F         n  16 measured   1 miss 93.8 gap_p95 55.4 point_p95 58.7 over10 100.0 fix_n 1 t 0.50
+S05 oracle   B         n  16 measured   5 miss 68.8 gap_p95 74.1 point_p95 81.0 over10 60.0 fix_n 3 t 1.17
+S05 oracle   C         n  16 measured   5 miss 68.8 gap_p95 74.1 point_p95 81.0 over10 60.0 fix_n 0 t -
+S05 oracle   C_no_gate n  16 measured   5 miss 68.8 gap_p95 74.1 point_p95 81.0 over10 60.0 fix_n 0 t -
+S05 oracle   C_one     n  16 measured   5 miss 68.8 gap_p95 74.1 point_p95 81.0 over10 60.0 fix_n 3 t 1.17
+S05 oracle   F         n  16 measured   5 miss 68.8 gap_p95 662.9 point_p95 689.1 over10 60.0 fix_n 3 t 0.50
+S05 ideal    B         n  16 measured   9 miss 43.8 gap_p95 452.3 point_p95 456.4 over10 44.4 fix_n 9 t 0.50
+S05 ideal    C         n  16 measured   9 miss 43.8 gap_p95 429.1 point_p95 433.2 over10 44.4 fix_n 4 t 1.33
+S05 ideal    C_no_gate n  16 measured   9 miss 43.8 gap_p95 429.1 point_p95 433.2 over10 44.4 fix_n 4 t 1.25
+S05 ideal    C_one     n  16 measured   9 miss 43.8 gap_p95 429.1 point_p95 433.2 over10 33.3 fix_n 8 t 1.08
+S05 ideal    F         n  16 measured   8 miss 50.0 gap_p95 663.5 point_p95 768.9 over10 50.0 fix_n 7 t 0.67
+S05 original A         n  16 measured   7 miss 56.2 gap_p95 40.9 point_p95 68.9 over10 14.3 fix_n 0 t -
+S06 auto     B         n  14 measured   4 miss 71.4 gap_p95 56.1 point_p95 100.4 over10 25.0 fix_n 3 t 0.17
+S06 auto     C         n  14 measured   4 miss 71.4 gap_p95 49.5 point_p95 96.5 over10 50.0 fix_n 1 t 1.17
+S06 auto     C_no_gate n  14 measured   4 miss 71.4 gap_p95 36.4 point_p95 96.5 over10 50.0 fix_n 2 t 1.58
+S06 auto     C_one     n  14 measured   4 miss 71.4 gap_p95 56.2 point_p95 98.3 over10 50.0 fix_n 2 t 1.08
+S06 auto     F         n  14 measured   4 miss 71.4 gap_p95 79.8 point_p95 121.9 over10 50.0 fix_n 2 t 0.75
+S06 oracle   B         n  14 measured   6 miss 57.1 gap_p95 53.5 point_p95 97.5 over10 16.7 fix_n 4 t 0.17
+S06 oracle   C         n  14 measured   6 miss 57.1 gap_p95 48.5 point_p95 92.5 over10 16.7 fix_n 3 t 1.67
+S06 oracle   C_no_gate n  14 measured   6 miss 57.1 gap_p95 32.2 point_p95 78.1 over10 16.7 fix_n 5 t 1.83
+S06 oracle   C_one     n  14 measured   6 miss 57.1 gap_p95 52.9 point_p95 94.0 over10 16.7 fix_n 4 t 1.25
+S06 oracle   F         n  14 measured   6 miss 57.1 gap_p95 38.2 point_p95 86.5 over10 16.7 fix_n 5 t 1.33
+S06 ideal    B         n  14 measured  10 miss 28.6 gap_p95 50.5 point_p95 81.8 over10 20.0 fix_n 9 t 0.17
+S06 ideal    C         n  14 measured  10 miss 28.6 gap_p95 44.3 point_p95 84.0 over10 20.0 fix_n 8 t 1.50
+S06 ideal    C_no_gate n  14 measured  10 miss 28.6 gap_p95 44.3 point_p95 84.0 over10 20.0 fix_n 8 t 1.25
+S06 ideal    C_one     n  14 measured  10 miss 28.6 gap_p95 49.3 point_p95 80.5 over10 20.0 fix_n 8 t 1.00
+S06 ideal    F         n  14 measured  10 miss 28.6 gap_p95 28.0 point_p95 41.9 over10 10.0 fix_n 7 t 0.67
+S06 original A         n  14 measured  10 miss 28.6 gap_p95 50.0 point_p95 105.8 over10 10.0 fix_n 0 t -
+## A vs B/C/F on common marks, all distances, scale=sys, 2 s
+S03 0-2 all   n   9 A-missing   6 common   3 | A: gap p50 10.9 p95 16.9 pt50 19.5 in10 1 | B: gap p50 5.8 p95 8.8 pt50 11.9 in10 0 | C: gap p50 0.0 p95 9.1 pt50 0.0 in10 2 |
+S03 0-2 floor n   5 A-missing   3 common   2 | A: gap p50 14.2 p95 17.2 pt50 27.3 in10 0 | B: gap p50 5.3 p95 5.8 pt50 12.9 in10 0 | C: gap p50 0.0 p95 0.0 pt50 0.0 in10 2 |
+S03 0-2 low   n   1 A-missing   0 common   1 | A: gap p50 7.3 p95 7.3 pt50 9.5 in10 1 | B: gap p50 9.2 p95 9.2 pt50 11.9 in10 0 | C: gap p50 10.1 p95 10.1 pt50 13.2 in10 0 |
+S03 0-2 upper n   3 A-missing   3 common   0 | -
+S03 0-5 all   n  22 A-missing  15 common   7 | A: gap p50 148.1 p95 238.7 pt50 152.0 in10 1 | B: gap p50 70.5 p95 212.9 pt50 71.4 in10 0 | C: gap p50 0.0 p95 7.3 pt50 0.0 in10 6 |
+S03 0-5 floor n  13 A-missing   7 common   6 | A: gap p50 165.2 p95 241.5 pt50 176.6 in10 0 | B: gap p50 79.6 p95 216.6 pt50 81.7 in10 0 | C: gap p50 0.0 p95 0.5 pt50 0.0 in10 6 |
+S03 0-5 low   n   3 A-missing   2 common   1 | A: gap p50 7.3 p95 7.3 pt50 9.5 in10 1 | B: gap p50 9.2 p95 9.2 pt50 11.9 in10 0 | C: gap p50 10.1 p95 10.1 pt50 13.2 in10 0 |
+S03 0-5 upper n   6 A-missing   6 common   0 | -
+S04 0-2 all   n   8 A-missing   0 common   8 | A: gap p50 12.4 p95 49.9 pt50 21.5 in10 3 | B: gap p50 14.0 p95 49.0 pt50 21.2 in10 2 | C: gap p50 11.0 p95 52.2 pt50 13.0 in10 4 |
+S04 0-2 floor n   4 A-missing   0 common   4 | A: gap p50 9.9 p95 27.7 pt50 21.5 in10 1 | B: gap p50 7.6 p95 22.3 pt50 21.0 in10 1 | C: gap p50 1.4 p95 13.9 pt50 2.6 in10 3 |
+S04 0-2 low   n   2 A-missing   0 common   2 | A: gap p50 47.9 p95 54.0 pt50 53.2 in10 0 | B: gap p50 48.1 p95 50.8 pt50 59.5 in10 0 | C: gap p50 52.1 p95 52.4 pt50 66.2 in10 0 |
+S04 0-2 upper n   2 A-missing   0 common   2 | A: gap p50 4.5 p95 6.3 pt50 5.0 in10 2 | B: gap p50 9.4 p95 12.5 pt50 11.2 in10 1 | C: gap p50 12.8 p95 18.8 pt50 15.2 in10 1 |
+S04 0-5 all   n  40 A-missing  22 common  18 | A: gap p50 34.5 p95 147.5 pt50 36.2 in10 4 | B: gap p50 34.1 p95 147.4 pt50 39.0 in10 4 | C: gap p50 18.6 p95 79.6 pt50 21.2 in10 7 |
+S04 0-5 floor n  11 A-missing   3 common   8 | A: gap p50 23.8 p95 139.8 pt50 27.8 in10 1 | B: gap p50 19.4 p95 111.7 pt50 27.2 in10 2 | C: gap p50 5.8 p95 42.6 pt50 7.3 in10 5 |
+S04 0-5 low   n   9 A-missing   3 common   6 | A: gap p50 40.4 p95 148.8 pt50 42.1 in10 1 | B: gap p50 48.1 p95 141.8 pt50 54.3 in10 1 | C: gap p50 48.4 p95 67.0 pt50 56.8 in10 1 |
+S04 0-5 upper n  20 A-missing  16 common   4 | A: gap p50 32.4 p95 75.0 pt50 34.0 in10 2 | B: gap p50 52.4 p95 93.9 pt50 55.0 in10 1 | C: gap p50 49.0 p95 84.7 pt50 52.1 in10 1 |
+S05 0-2 all   n  16 A-missing   9 common   7 | A: gap p50 21.7 p95 40.9 pt50 43.3 in10 2 | B: gap p50 19.4 p95 454.5 pt50 25.8 in10 3 | C: gap p50 9.2 p95 427.6 pt50 9.4 in10 4 |
+S05 0-2 floor n   4 A-missing   1 common   3 | A: gap p50 5.8 p95 20.1 pt50 8.7 in10 2 | B: gap p50 5.6 p95 28.6 pt50 8.4 in10 2 | C: gap p50 0.0 p95 4.9 pt50 0.0 in10 3 |
+S05 0-2 low   n   3 A-missing   2 common   1 | A: gap p50 45.2 p95 45.2 pt50 53.6 in10 0 | B: gap p50 6.5 p95 6.5 pt50 6.7 in10 1 | C: gap p50 9.2 p95 9.2 pt50 9.4 in10 1 |
+S05 0-2 upper n   9 A-missing   6 common   3 | A: gap p50 27.3 p95 30.4 pt50 43.3 in10 0 | B: gap p50 39.2 p95 573.2 pt50 55.2 in10 0 | C: gap p50 37.9 p95 538.9 pt50 54.8 in10 0 |
+S05 0-5 all   n  34 A-missing  22 common  12 | A: gap p50 38.0 p95 150.6 pt50 57.4 in10 2 | B: gap p50 43.7 p95 373.6 pt50 51.9 in10 3 | C: gap p50 22.9 p95 354.0 pt50 23.2 in10 6 |
+S05 0-5 floor n   9 A-missing   3 common   6 | A: gap p50 55.1 p95 149.0 pt50 80.8 in10 2 | B: gap p50 40.4 p95 141.9 pt50 46.0 in10 2 | C: gap p50 0.0 p95 119.2 pt50 0.0 in10 5 |
+S05 0-5 low   n   8 A-missing   5 common   3 | A: gap p50 57.5 p95 134.8 pt50 61.2 in10 0 | B: gap p50 48.2 p95 133.7 pt50 51.0 in10 1 | C: gap p50 47.6 p95 133.7 pt50 50.8 in10 1 |
+S05 0-5 upper n  17 A-missing  14 common   3 | A: gap p50 27.3 p95 30.4 pt50 43.3 in10 0 | B: gap p50 39.2 p95 573.2 pt50 55.2 in10 0 | C: gap p50 37.9 p95 538.9 pt50 54.8 in10 0 |
+S06 0-2 all   n  14 A-missing   4 common  10 | A: gap p50 7.5 p95 50.0 pt50 39.9 in10 2 | B: gap p50 6.9 p95 50.5 pt50 41.3 in10 2 | C: gap p50 0.0 p95 44.3 pt50 0.0 in10 8 |
+S06 0-2 low   n   6 A-missing   0 common   6 | A: gap p50 13.7 p95 28.3 pt50 23.6 in10 2 | B: gap p50 26.2 p95 49.6 pt50 39.5 in10 2 | C: gap p50 1.6 p95 44.7 pt50 1.7 in10 4 |
+S06 0-2 upper n   4 A-missing   4 common   0 | -
+S06 0-5 all   n  33 A-missing  19 common  14 | A: gap p50 26.1 p95 274.1 pt50 42.9 in10 2 | B: gap p50 45.8 p95 111.5 pt50 62.5 in10 2 | C: gap p50 0.0 p95 57.0 pt50 0.0 in10 11 |
+S06 0-5 low   n  12 A-missing   4 common   8 | A: gap p50 26.1 p95 70.4 pt50 36.3 in10 2 | B: gap p50 45.8 p95 88.5 pt50 62.8 in10 2 | C: gap p50 0.0 p95 44.5 pt50 0.0 in10 6 |
+S06 0-5 upper n  12 A-missing  12 common   0 | -
+## funnel ideal all_cam 2 s, all distances, scale fix / sys
+fix S03 0.5 {'n': 63, 'two_n': 22, 'two_votes_n': 1, 'decided_n': 1, 'selected_improved_n': 1, 'missing': 21, 'no_pair': 20, 'both_bad': 1, 'pending': 20, 'wrong_choice': 0, 'within10': 1}
+fix S03 1.0 {'n': 63, 'two_n': 22, 'two_votes_n': 3, 'decided_n': 3, 'selected_improved_n': 3, 'missing': 21, 'no_pair': 20, 'both_bad': 1, 'pending': 18, 'wrong_choice': 0, 'within10': 3}
+fix S03 2.0 {'n': 63, 'two_n': 23, 'two_votes_n': 15, 'decided_n': 15, 'selected_improved_n': 15, 'missing': 16, 'no_pair': 24, 'both_bad': 1, 'pending': 7, 'wrong_choice': 0, 'within10': 15}
+fix S04 0.5 {'n': 76, 'two_n': 31, 'two_votes_n': 0, 'decided_n': 0, 'selected_improved_n': 0, 'missing': 24, 'no_pair': 21, 'both_bad': 10, 'pending': 21, 'wrong_choice': 0, 'within10': 0}
+fix S04 1.0 {'n': 76, 'two_n': 32, 'two_votes_n': 3, 'decided_n': 3, 'selected_improved_n': 2, 'missing': 19, 'no_pair': 25, 'both_bad': 11, 'pending': 19, 'wrong_choice': 0, 'within10': 2}
+fix S04 2.0 {'n': 76, 'two_n': 34, 'two_votes_n': 19, 'decided_n': 18, 'selected_improved_n': 15, 'missing': 14, 'no_pair': 28, 'both_bad': 12, 'pending': 11, 'wrong_choice': 0, 'within10': 11}
+fix S05 0.5 {'n': 82, 'two_n': 22, 'two_votes_n': 1, 'decided_n': 1, 'selected_improved_n': 1, 'missing': 38, 'no_pair': 22, 'both_bad': 8, 'pending': 14, 'wrong_choice': 0, 'within10': 0}
+fix S05 1.0 {'n': 82, 'two_n': 22, 'two_votes_n': 2, 'decided_n': 2, 'selected_improved_n': 2, 'missing': 38, 'no_pair': 22, 'both_bad': 8, 'pending': 13, 'wrong_choice': 0, 'within10': 1}
+fix S05 2.0 {'n': 82, 'two_n': 22, 'two_votes_n': 15, 'decided_n': 14, 'selected_improved_n': 10, 'missing': 32, 'no_pair': 28, 'both_bad': 9, 'pending': 4, 'wrong_choice': 0, 'within10': 9}
+fix S06 0.5 {'n': 100, 'two_n': 44, 'two_votes_n': 1, 'decided_n': 1, 'selected_improved_n': 1, 'missing': 35, 'no_pair': 21, 'both_bad': 9, 'pending': 34, 'wrong_choice': 0, 'within10': 1}
+fix S06 1.0 {'n': 100, 'two_n': 47, 'two_votes_n': 3, 'decided_n': 3, 'selected_improved_n': 3, 'missing': 27, 'no_pair': 26, 'both_bad': 11, 'pending': 33, 'wrong_choice': 0, 'within10': 3}
+fix S06 2.0 {'n': 100, 'two_n': 49, 'two_votes_n': 22, 'decided_n': 21, 'selected_improved_n': 21, 'missing': 20, 'no_pair': 31, 'both_bad': 11, 'pending': 21, 'wrong_choice': 0, 'within10': 17}
+sys S03 0.5 {'n': 63, 'two_n': 22, 'two_votes_n': 1, 'decided_n': 1, 'selected_improved_n': 1, 'missing': 21, 'no_pair': 20, 'both_bad': 1, 'pending': 20, 'wrong_choice': 0, 'within10': 1}
+sys S03 1.0 {'n': 63, 'two_n': 22, 'two_votes_n': 3, 'decided_n': 3, 'selected_improved_n': 3, 'missing': 21, 'no_pair': 20, 'both_bad': 1, 'pending': 18, 'wrong_choice': 0, 'within10': 3}
+sys S03 2.0 {'n': 63, 'two_n': 23, 'two_votes_n': 16, 'decided_n': 16, 'selected_improved_n': 16, 'missing': 16, 'no_pair': 24, 'both_bad': 1, 'pending': 6, 'wrong_choice': 0, 'within10': 16}
+sys S04 0.5 {'n': 76, 'two_n': 31, 'two_votes_n': 0, 'decided_n': 0, 'selected_improved_n': 0, 'missing': 24, 'no_pair': 21, 'both_bad': 9, 'pending': 22, 'wrong_choice': 0, 'within10': 0}
+sys S04 1.0 {'n': 76, 'two_n': 32, 'two_votes_n': 3, 'decided_n': 2, 'selected_improved_n': 2, 'missing': 19, 'no_pair': 25, 'both_bad': 10, 'pending': 20, 'wrong_choice': 0, 'within10': 2}
+sys S04 2.0 {'n': 76, 'two_n': 34, 'two_votes_n': 19, 'decided_n': 18, 'selected_improved_n': 15, 'missing': 14, 'no_pair': 28, 'both_bad': 11, 'pending': 11, 'wrong_choice': 0, 'within10': 12}
+sys S05 0.5 {'n': 82, 'two_n': 23, 'two_votes_n': 1, 'decided_n': 1, 'selected_improved_n': 1, 'missing': 38, 'no_pair': 21, 'both_bad': 6, 'pending': 17, 'wrong_choice': 0, 'within10': 0}
+sys S05 1.0 {'n': 82, 'two_n': 23, 'two_votes_n': 2, 'decided_n': 2, 'selected_improved_n': 2, 'missing': 38, 'no_pair': 21, 'both_bad': 6, 'pending': 16, 'wrong_choice': 0, 'within10': 1}
+sys S05 2.0 {'n': 82, 'two_n': 23, 'two_votes_n': 14, 'decided_n': 13, 'selected_improved_n': 9, 'missing': 32, 'no_pair': 27, 'both_bad': 7, 'pending': 7, 'wrong_choice': 0, 'within10': 9}
+sys S06 0.5 {'n': 100, 'two_n': 44, 'two_votes_n': 1, 'decided_n': 1, 'selected_improved_n': 1, 'missing': 35, 'no_pair': 21, 'both_bad': 9, 'pending': 34, 'wrong_choice': 0, 'within10': 1}
+sys S06 1.0 {'n': 100, 'two_n': 47, 'two_votes_n': 5, 'decided_n': 5, 'selected_improved_n': 5, 'missing': 27, 'no_pair': 26, 'both_bad': 11, 'pending': 32, 'wrong_choice': 0, 'within10': 4}
+sys S06 2.0 {'n': 100, 'two_n': 49, 'two_votes_n': 30, 'decided_n': 30, 'selected_improved_n': 30, 'missing': 20, 'no_pair': 31, 'both_bad': 11, 'pending': 13, 'wrong_choice': 0, 'within10': 25}
